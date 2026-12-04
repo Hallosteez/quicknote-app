@@ -1,0 +1,43 @@
+# Local app data / user information
+QuickNote_Data/
+*.db
+*.sqlite
+*.sqlite3
+*.log
+*.bak
+*.backup
+
+# Generated Windows builds / packages
+dist/
+release/
+*.exe
+*.msi
+*.zip
+*.sha256
+SHA256SUMS.txt
+
+# Node / Capacitor generated files
+node_modules/
+mobile/node_modules/
+mobile/www/
+mobile/android/
+mobile/ios/
+mobile/dist/
+mobile/package-lock.json.tmp
+
+# Android signing material
+*.jks
+*.keystore
+*.p12
+*.pfx
+key.properties
+
+# Go outputs
+launcher/QuickNote.exe
+*.test
+
+# Editors / OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
